@@ -10,7 +10,7 @@ Welcome to the trdtnguyen.github.io wiki!
 * To change the top navigation menu, change `_data/navigation.yml` file
 * As a default, `_pages/about.md` is displayed when you enter the website. Change it as need.
 * To change page font size, edit `.page__content` class in `_sass/_page.scss`.
-* Adding new category
+* [Adding new category](https://github.com/trdtnguyen/trdtnguyen.github.io/wiki/Adding-new-category)
 
 # More reading
 * [Github + Jekyll eco-system](https://github.com/trdtnguyen/trdtnguyen.github.io/wiki/GitHub-and-Jekyll-ecosystem)
