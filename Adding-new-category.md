@@ -1,0 +1,42 @@
+
+Suppose you want to add a new category named "resources" that consists of pages about useful resources such as websites, books, tips that you would like to share. Follow the below steps to create the new category:
+* Edit `_config.yml` file: There are two places you must add your new content: the `collections` key and the `defaults` key
+
+```
+...
+collections:
+  resources:
+      output: true
+      permalink: /:collection/:path/
+...
+```
+```
+...
+defaults:
+   # _resources
+  - scope:
+      path: ""
+      type: resources
+    values:
+      layout: single
+      author_profile: true
+      share: true
+      comment: false
+...
+```
+
+* Edit `_data/navigation.yml`, add below code into the current file.
+```
+- title: "Resources"
+    url: /resources/
+```
+* Create new directory named `_resources` and add a first page e.g., `phd_resource.md` into it.
+```
+---
+title: "Useful resource for Ph.D students"
+collection: resources
+---
+
+Useful website/book/info for Ph.D students.
+```
+Done. Refresh your server and see the result.
