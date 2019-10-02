@@ -30,6 +30,24 @@ defaults:
 - title: "Resources"
     url: /resources/
 ```
+
+* Create `_pages\resources.html` page that the url in `_data/navigation.yml` will link to. This page list out all pages in the "resources" directory.
+
+```
+---
+layout: archive
+title: "Resources"
+permalink: /resources/
+author_profile: true
+---
+
+{% include base_path %}
+
+
+{% for post in site.resources %}
+  {% include archive-single.html %}
+{% endfor %}
+```
 * Create new directory named `_resources` and add a first page e.g., `phd_resource.md` into it.
 ```
 ---
