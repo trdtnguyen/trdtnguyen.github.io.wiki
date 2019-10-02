@@ -57,4 +57,5 @@ collection: resources
 
 Useful website/book/info for Ph.D students.
 ```
+Note that the header is necessary. The system uses the value assigned for the `collection` key to group a page to a collection.
 Done. Refresh your server and see the result.
